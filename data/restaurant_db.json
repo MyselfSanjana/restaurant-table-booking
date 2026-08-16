@@ -1,0 +1,189 @@
+{
+  "tables": [
+    {
+      "_id": "tbl-1",
+      "tableNumber": 1,
+      "name": "Window Table 1",
+      "capacity": 2,
+      "minGuests": 1,
+      "location": "Window Side",
+      "shape": "round",
+      "description": "Quiet table by the large glass windows with garden views.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-2",
+      "tableNumber": 2,
+      "name": "Window Table 2",
+      "capacity": 2,
+      "minGuests": 1,
+      "location": "Window Side",
+      "shape": "round",
+      "description": "Comfortable booth by the window with warm ambient lighting.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-3",
+      "tableNumber": 3,
+      "name": "Courtyard Patio 1",
+      "capacity": 2,
+      "minGuests": 1,
+      "location": "Courtyard Patio",
+      "shape": "square",
+      "description": "Open-air patio table for pleasant evening dining.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-4",
+      "tableNumber": 4,
+      "name": "Courtyard Patio 2",
+      "capacity": 4,
+      "minGuests": 2,
+      "location": "Courtyard Patio",
+      "shape": "square",
+      "description": "Spacious patio table under the evening sky, perfect for dinner.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-5",
+      "tableNumber": 5,
+      "name": "Main Dining 1",
+      "capacity": 4,
+      "minGuests": 2,
+      "location": "Main Dining Room",
+      "shape": "round",
+      "description": "Central dining room seating with views of the open kitchen.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-6",
+      "tableNumber": 6,
+      "name": "Main Dining 2",
+      "capacity": 4,
+      "minGuests": 2,
+      "location": "Main Dining Room",
+      "shape": "square",
+      "description": "Comfortable cushioned booth table in our main dining area.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-7",
+      "tableNumber": 7,
+      "name": "Family Booth",
+      "capacity": 6,
+      "minGuests": 3,
+      "location": "Main Dining Room",
+      "shape": "rectangle",
+      "description": "Spacious dining booth suited for family dinners and group get-togethers.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-8",
+      "tableNumber": 8,
+      "name": "Garden Terrace",
+      "capacity": 6,
+      "minGuests": 3,
+      "location": "Garden Terrace",
+      "shape": "rectangle",
+      "description": "Covered terrace seating overlooking the outdoor greenery.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-9",
+      "tableNumber": 9,
+      "name": "Private Dining 1",
+      "capacity": 6,
+      "minGuests": 4,
+      "location": "Private Dining Area",
+      "shape": "round",
+      "description": "Private dining room suited for intimate family gatherings or celebrations.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-10",
+      "tableNumber": 10,
+      "name": "Private Dining 2",
+      "capacity": 8,
+      "minGuests": 5,
+      "location": "Private Dining Area",
+      "shape": "rectangle",
+      "description": "Spacious private dining room with dedicated table service.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-11",
+      "tableNumber": 11,
+      "name": "Large Group Table",
+      "capacity": 10,
+      "minGuests": 6,
+      "location": "Main Dining Room",
+      "shape": "rectangle",
+      "description": "Long dining table ideal for celebrations and group gatherings.",
+      "status": "active"
+    },
+    {
+      "_id": "tbl-12",
+      "tableNumber": 12,
+      "name": "Lounge Table",
+      "capacity": 2,
+      "minGuests": 1,
+      "location": "Lounge Area",
+      "shape": "round",
+      "description": "Casual table in the lounge area, close to our beverage and mocktail bar.",
+      "status": "active"
+    }
+  ],
+  "reservations": [
+    {
+      "_id": "res-sample-1",
+      "reservationCode": "AURA-44912",
+      "tableId": "tbl-4",
+      "tableName": "Courtyard Patio 2",
+      "tableLocation": "Courtyard Patio",
+      "tableCapacity": 4,
+      "date": "2026-08-25",
+      "startTime": "7:30 PM",
+      "endTime": "9:00 PM",
+      "startMinutes": 1170,
+      "endMinutes": 1260,
+      "guests": 4,
+      "name": "Vikramaditya Rathore",
+      "email": "vikram.rathore@example.in",
+      "phone": "+91 98290 44812",
+      "specialRequest": "Anniversary celebration. Would appreciate a quiet courtyard table.",
+      "occasion": "Anniversary",
+      "status": "confirmed",
+      "createdAt": "2026-08-16T08:47:43.017Z"
+    },
+    {
+      "_id": "res-sample-2",
+      "reservationCode": "AURA-88231",
+      "tableId": "tbl-1",
+      "tableName": "Window Table 1",
+      "tableLocation": "Window Side",
+      "tableCapacity": 2,
+      "date": "2026-08-25",
+      "startTime": "8:00 PM",
+      "endTime": "9:30 PM",
+      "startMinutes": 1200,
+      "endMinutes": 1290,
+      "guests": 2,
+      "name": "Ananya Sharma",
+      "email": "ananya.sharma@example.in",
+      "phone": "+91 98110 52319",
+      "specialRequest": "Vegetarian tasting menu preferred.",
+      "occasion": "Dinner",
+      "status": "confirmed",
+      "createdAt": "2026-08-16T08:47:43.017Z"
+    }
+  ],
+  "users": [
+    {
+      "_id": "usr-1786870468033-960",
+      "name": "sanjana",
+      "email": "sanjanabansal1908@gmail.com",
+      "passwordHash": "$2b$10$O.nBG8iOkHkbRerLIfLH3OH1NnoIH.nM05L5rYSoFZ8OqMYB2m/1W",
+      "createdAt": "2026-08-16T08:54:28.033Z"
+    }
+  ]
+}

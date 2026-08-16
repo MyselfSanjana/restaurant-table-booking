@@ -1,0 +1,7 @@
+{
+  "name": "Aura Dining",
+  "description": "Modern Indian restaurant website with real-time table reservations, menu exploration, and booking management in C-Scheme, Jaipur, Rajasthan, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
